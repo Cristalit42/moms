@@ -1,0 +1,82 @@
+.contacts {}
+
+.contacts__content-wrapper {
+  background: #b0c5d8;
+  border-radius: 50px;
+  display: flex;
+  justify-content: space-between;
+
+  .section-title {
+    color: #fff;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+  }
+}
+
+.contacts__content {
+  padding: 30px;
+  padding-left: 120px;
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    max-width: 330px;
+    margin-top: 30px;
+  }
+
+  input:not(.custom-checkbox input) {
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+    border-radius: 50px;
+    background: #fff;
+    padding: 18px;
+    padding-left: 40px;
+    width: 100%;
+  }
+}
+
+.custom-checkbox {
+  display: flex;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+
+  span {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+  }
+}
+
+.custom-checkbox input {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid #fff;
+  background: transparent;
+  border-radius: 3px;
+  margin-right: 8px;
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.custom-checkbox input:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 9px;
+  transform: translate(-50%, -50%);
+  background: no-repeat center/contain url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='9' fill='none'><path stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.495' d='M1 4.5 3.667 8 9 1'/></svg>");
+}

@@ -1,0 +1,57 @@
+.burger {
+  background: #5f8fb7;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+
+  position: fixed;
+  left: 0;
+  width: 100%;
+  border-radius: 0 0 50px 50px;
+  transform: translateY(-100%);
+  /* спрятано сверху */
+  transition: transform 0.3s ease;
+  z-index: 50;
+}
+
+.burger--active {
+  transform: translateY(0);
+  /* показ */
+}
+
+
+.burger__content {}
+
+.burger__nav {
+  font-weight: 400;
+  font-size: 16px;
+  color: #fff;
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.burger__contacts {
+  font-weight: 400;
+  font-size: 16px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.burger__contacts-btns {
+  display: flex;
+  gap: 25px;
+}
+
+.burger-toggle {
+  margin: 0 auto;
+  cursor: grab;
+  padding: 20px;
+  position: relative;
+  bottom: -20px;
+}
