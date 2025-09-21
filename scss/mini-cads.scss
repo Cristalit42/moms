@@ -1,0 +1,48 @@
+.mini-cards {}
+
+.mini-cards__content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+
+  @media (max-width: 1000px){
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+.mini-cards__content-item {
+  padding: 70px 10px;
+  box-shadow: 6px 9px 25px 0 rgba(57, 59, 61, 0.24);
+  background: #fff;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  p {
+    font-weight: 400;
+    font-size: 14px;
+    text-align: center;
+    color: #79a2c4;
+  }
+
+  img{
+    @media (max-width: 1000px){
+      max-width: 80px;
+    }
+  }
+
+  @media (max-width: 1000px){
+    padding: 20px;
+  }
+
+}
+
+.mini-cards__item-title {
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  color: #79a2c4;
+}
